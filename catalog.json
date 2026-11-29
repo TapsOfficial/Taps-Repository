@@ -1,3 +1,14 @@
 {
-  "apps": []
+  "apps": [
+    {
+      "package": "taps",
+      "version": "0.4",
+      "architecture": "all",
+      "name": "Taps",
+      "description": "Application Store",
+      "changelog": "Newest Version",
+      "url": "https://raw.githubusercontent.com/TapsOfficial/Taps-Repository/main/d2ce4fd515483108cef0f8d4eac6b81d2c554096ab5ca9345445ae25c4b59172.deb",
+      "sha256": "d2ce4fd515483108cef0f8d4eac6b81d2c554096ab5ca9345445ae25c4b59172"
+    }
+  ]
 }
