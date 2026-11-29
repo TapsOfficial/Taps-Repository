@@ -4,13 +4,13 @@
       "package": "ciphervault-tac",
       "version": "1.2.0",
       "architecture": "all",
-      "name": "ciphervault-tac",
+      "name": "CipherVault",
       "description": "Encription App",
       "changelog": "Newest Version",
       "url": "https://raw.githubusercontent.com/TapsOfficial/Taps-Repository/main/1c0b30edcbde11633d99d8a1ab6db6f33efe9b78d394d3669d96bde869c91bf7.deb",
       "sha256": "1c0b30edcbde11633d99d8a1ab6db6f33efe9b78d394d3669d96bde869c91bf7",
       "category": "Utilities",
-      "featured": false,
+      "featured": true,
       "icon": "https://raw.githubusercontent.com/TapsOfficial/Taps-Repository/main/image-51028ba996cca2faaeac9740a107daa3a525ee5a240368097fedae0c835f54bf.png",
       "screenshots": [
         "https://raw.githubusercontent.com/TapsOfficial/Taps-Repository/main/image-3c70aa086ec5d032e55dd31be74bfb7272735c48d7af07a09344c8a63aeb80a6.png"
