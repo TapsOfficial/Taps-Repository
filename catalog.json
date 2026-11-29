@@ -31,16 +31,6 @@
       "sha256": "20d323052f611a9ece858f741bfb412fc58704e4768a39f4b7d4c08035597a59"
     },
     {
-      "package": "taps-publisher",
-      "version": "0.2",
-      "architecture": "all",
-      "name": "Taps Publisher",
-      "description": "Application for Taps creator",
-      "changelog": "Updated display and options",
-      "url": "https://raw.githubusercontent.com/TapsOfficial/Taps-Repository/main/20252f8cac4b8f7b43684a5e8a9a6effbb6edd9f104ccd6cb462431d16f66b57.deb",
-      "sha256": "20252f8cac4b8f7b43684a5e8a9a6effbb6edd9f104ccd6cb462431d16f66b57"
-    },
-    {
       "package": "taps",
       "version": "0.6",
       "architecture": "all",
