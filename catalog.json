@@ -19,6 +19,16 @@
       "changelog": "Newest Version",
       "url": "https://raw.githubusercontent.com/TapsOfficial/Taps-Repository/main/1c0b30edcbde11633d99d8a1ab6db6f33efe9b78d394d3669d96bde869c91bf7.deb",
       "sha256": "1c0b30edcbde11633d99d8a1ab6db6f33efe9b78d394d3669d96bde869c91bf7"
+    },
+    {
+      "package": "network-monitor",
+      "version": "1.5.1",
+      "architecture": "all",
+      "name": "Network Monitor",
+      "description": "Device detection application",
+      "changelog": "Newest Version",
+      "url": "https://raw.githubusercontent.com/TapsOfficial/Taps-Repository/main/cf5de2d87fbce4af5adf9df841a8ea4810398d2e6a6b23afc55101e724cafe19.deb",
+      "sha256": "cf5de2d87fbce4af5adf9df841a8ea4810398d2e6a6b23afc55101e724cafe19"
     }
   ]
 }
