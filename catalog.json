@@ -53,22 +53,6 @@
       "featured": false
     },
     {
-      "package": "ciphervault-tac",
-      "version": "1.3.0",
-      "architecture": "all",
-      "name": "CipherVault",
-      "description": "Encription App",
-      "changelog": "Display settings: Configurable screen resolutions and aspect ratios, including 640\u00d7480 (4:3), widescreen (16:9), and custom dimensions.\n\n\n\nTransparent icon: Retain your gold lock-and-key design while removing the white background from the PNG.\n\n\n\nPatch Notes tab: Move version information into a dedicated tab containing the update history.\n\n\n\nBlack dark mode: Black backgrounds, charcoal controls, white text, and gold accents matching the application icon.",
-      "url": "https://raw.githubusercontent.com/TapsOfficial/Taps-Repository/main/9548384a0949f908608435e26c04e30d161bf7eeb7ccc61260667215c035344f.deb",
-      "sha256": "9548384a0949f908608435e26c04e30d161bf7eeb7ccc61260667215c035344f",
-      "category": "Utilities",
-      "featured": true,
-      "icon": "https://raw.githubusercontent.com/TapsOfficial/Taps-Repository/main/image-51028ba996cca2faaeac9740a107daa3a525ee5a240368097fedae0c835f54bf.png",
-      "screenshots": [
-        "https://raw.githubusercontent.com/TapsOfficial/Taps-Repository/main/image-3c70aa086ec5d032e55dd31be74bfb7272735c48d7af07a09344c8a63aeb80a6.png"
-      ]
-    },
-    {
       "package": "ciphervault-full",
       "version": "1.4.0",
       "architecture": "all",
