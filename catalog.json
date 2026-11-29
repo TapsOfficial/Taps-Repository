@@ -75,6 +75,18 @@
       "sha256": "32926bb678388cb8f11ed4e97b320ec77e122b9c47be1cffe0f1d39379d079fd",
       "category": "Utilities",
       "featured": true
+    },
+    {
+      "package": "ciphervault-encrypt-decrypt",
+      "version": "1.4.0",
+      "architecture": "all",
+      "name": "CipherVault - Ec/DcOnly",
+      "description": "Encryption/Decryption  App",
+      "changelog": "Display settings: Configurable screen resolutions and aspect ratios, including 640\u00d7480 (4:3), widescreen (16:9), and custom dimensions.\n\n\n\nTransparent icon: Retain your gold lock-and-key design while removing the white background from the PNG.\n\n\n\nPatch Notes tab: Move version information into a dedicated tab containing the update history.\n\n\n\nBlack dark mode: Black backgrounds, charcoal controls, white text, and gold accents matching the application icon.",
+      "url": "https://raw.githubusercontent.com/TapsOfficial/Taps-Repository/main/5dfd3822d8f08c5091b006161ebbdc77820704a2fb9f650c714360798f07485e.deb",
+      "sha256": "5dfd3822d8f08c5091b006161ebbdc77820704a2fb9f650c714360798f07485e",
+      "category": "Utilities",
+      "featured": true
     }
   ]
 }
