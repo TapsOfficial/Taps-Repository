@@ -39,6 +39,16 @@
       "changelog": "Latest Update",
       "url": "https://raw.githubusercontent.com/TapsOfficial/Taps-Repository/main/39db5b737338fcb582b512d78b30ce194a32dc98d96f0989f737fe6b0d9d798b.deb",
       "sha256": "39db5b737338fcb582b512d78b30ce194a32dc98d96f0989f737fe6b0d9d798b"
+    },
+    {
+      "package": "servermonitor",
+      "version": "2.0.0",
+      "architecture": "all",
+      "name": "ServerMonitor",
+      "description": "ServerMonitor allows you to monitor web GUI software from one application without having to use a web browser.",
+      "changelog": "Latest Update",
+      "url": "https://raw.githubusercontent.com/TapsOfficial/Taps-Repository/main/20d323052f611a9ece858f741bfb412fc58704e4768a39f4b7d4c08035597a59.deb",
+      "sha256": "20d323052f611a9ece858f741bfb412fc58704e4768a39f4b7d4c08035597a59"
     }
   ]
 }
