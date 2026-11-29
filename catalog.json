@@ -29,6 +29,16 @@
       "changelog": "Newest Version",
       "url": "https://raw.githubusercontent.com/TapsOfficial/Taps-Repository/main/cf5de2d87fbce4af5adf9df841a8ea4810398d2e6a6b23afc55101e724cafe19.deb",
       "sha256": "cf5de2d87fbce4af5adf9df841a8ea4810398d2e6a6b23afc55101e724cafe19"
+    },
+    {
+      "package": "innerchat",
+      "version": "1.5.2",
+      "architecture": "all",
+      "name": "InnerChat",
+      "description": "IP based communication platform.  Talk to other devices on the same network using this application.",
+      "changelog": "Latest Update",
+      "url": "https://raw.githubusercontent.com/TapsOfficial/Taps-Repository/main/39db5b737338fcb582b512d78b30ce194a32dc98d96f0989f737fe6b0d9d798b.deb",
+      "sha256": "39db5b737338fcb582b512d78b30ce194a32dc98d96f0989f737fe6b0d9d798b"
     }
   ]
 }
