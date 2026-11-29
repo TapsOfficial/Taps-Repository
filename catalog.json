@@ -1,16 +1,6 @@
 {
   "apps": [
     {
-      "package": "taps",
-      "version": "0.4",
-      "architecture": "all",
-      "name": "Taps",
-      "description": "Application Store",
-      "changelog": "Newest Version",
-      "url": "https://raw.githubusercontent.com/TapsOfficial/Taps-Repository/main/d2ce4fd515483108cef0f8d4eac6b81d2c554096ab5ca9345445ae25c4b59172.deb",
-      "sha256": "d2ce4fd515483108cef0f8d4eac6b81d2c554096ab5ca9345445ae25c4b59172"
-    },
-    {
       "package": "ciphervault-tac",
       "version": "1.2.0",
       "architecture": "all",
@@ -59,6 +49,16 @@
       "changelog": "Newest Version",
       "url": "https://raw.githubusercontent.com/TapsOfficial/Taps-Repository/main/8db66ccfa98d5c52595fdce6aee9eef95c8646b3267c70a63dad8505f58c1ca8.deb",
       "sha256": "8db66ccfa98d5c52595fdce6aee9eef95c8646b3267c70a63dad8505f58c1ca8"
+    },
+    {
+      "package": "taps",
+      "version": "0.5",
+      "architecture": "all",
+      "name": "Taps",
+      "description": "Application Store",
+      "changelog": "Newest Version",
+      "url": "https://raw.githubusercontent.com/TapsOfficial/Taps-Repository/main/07c9fe5c2c6ee208c5f49b163771794e521d848ef1714455beb3e073ace1cdf4.deb",
+      "sha256": "07c9fe5c2c6ee208c5f49b163771794e521d848ef1714455beb3e073ace1cdf4"
     }
   ]
 }
