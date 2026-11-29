@@ -43,16 +43,6 @@
       "sha256": "20d323052f611a9ece858f741bfb412fc58704e4768a39f4b7d4c08035597a59"
     },
     {
-      "package": "taps",
-      "version": "0.5",
-      "architecture": "all",
-      "name": "Taps",
-      "description": "Application Store",
-      "changelog": "Newest Version",
-      "url": "https://raw.githubusercontent.com/TapsOfficial/Taps-Repository/main/07c9fe5c2c6ee208c5f49b163771794e521d848ef1714455beb3e073ace1cdf4.deb",
-      "sha256": "07c9fe5c2c6ee208c5f49b163771794e521d848ef1714455beb3e073ace1cdf4"
-    },
-    {
       "package": "taps-publisher",
       "version": "0.2",
       "architecture": "all",
@@ -61,6 +51,18 @@
       "changelog": "Updated display and options",
       "url": "https://raw.githubusercontent.com/TapsOfficial/Taps-Repository/main/20252f8cac4b8f7b43684a5e8a9a6effbb6edd9f104ccd6cb462431d16f66b57.deb",
       "sha256": "20252f8cac4b8f7b43684a5e8a9a6effbb6edd9f104ccd6cb462431d16f66b57"
+    },
+    {
+      "package": "taps",
+      "version": "0.6",
+      "architecture": "all",
+      "name": "Taps",
+      "description": "Application Store",
+      "changelog": "Added new app pages and automatic updates.",
+      "url": "https://raw.githubusercontent.com/TapsOfficial/Taps-Repository/main/fb48aa622661a0f346c80958b49b71ec818fc13c90aaa2da4baa39ef34ea26ed.deb",
+      "sha256": "fb48aa622661a0f346c80958b49b71ec818fc13c90aaa2da4baa39ef34ea26ed",
+      "category": "Utilities",
+      "featured": false
     }
   ]
 }
