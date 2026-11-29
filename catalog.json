@@ -41,16 +41,6 @@
       "sha256": "20d323052f611a9ece858f741bfb412fc58704e4768a39f4b7d4c08035597a59"
     },
     {
-      "package": "taps-publisher",
-      "version": "0.1",
-      "architecture": "all",
-      "name": "Taps Pubisher",
-      "description": "Application  for Taps creator",
-      "changelog": "Newest Version",
-      "url": "https://raw.githubusercontent.com/TapsOfficial/Taps-Repository/main/8db66ccfa98d5c52595fdce6aee9eef95c8646b3267c70a63dad8505f58c1ca8.deb",
-      "sha256": "8db66ccfa98d5c52595fdce6aee9eef95c8646b3267c70a63dad8505f58c1ca8"
-    },
-    {
       "package": "taps",
       "version": "0.5",
       "architecture": "all",
@@ -59,6 +49,16 @@
       "changelog": "Newest Version",
       "url": "https://raw.githubusercontent.com/TapsOfficial/Taps-Repository/main/07c9fe5c2c6ee208c5f49b163771794e521d848ef1714455beb3e073ace1cdf4.deb",
       "sha256": "07c9fe5c2c6ee208c5f49b163771794e521d848ef1714455beb3e073ace1cdf4"
+    },
+    {
+      "package": "taps-publisher",
+      "version": "0.2",
+      "architecture": "all",
+      "name": "Taps Publisher",
+      "description": "Application for Taps creator",
+      "changelog": "Updated display and options",
+      "url": "https://raw.githubusercontent.com/TapsOfficial/Taps-Repository/main/20252f8cac4b8f7b43684a5e8a9a6effbb6edd9f104ccd6cb462431d16f66b57.deb",
+      "sha256": "20252f8cac4b8f7b43684a5e8a9a6effbb6edd9f104ccd6cb462431d16f66b57"
     }
   ]
 }
