@@ -21,16 +21,6 @@
       "sha256": "39db5b737338fcb582b512d78b30ce194a32dc98d96f0989f737fe6b0d9d798b"
     },
     {
-      "package": "servermonitor",
-      "version": "2.0.0",
-      "architecture": "all",
-      "name": "ServerMonitor",
-      "description": "ServerMonitor allows you to monitor web GUI software from one application without having to use a web browser.",
-      "changelog": "Latest Update",
-      "url": "https://raw.githubusercontent.com/TapsOfficial/Taps-Repository/main/20d323052f611a9ece858f741bfb412fc58704e4768a39f4b7d4c08035597a59.deb",
-      "sha256": "20d323052f611a9ece858f741bfb412fc58704e4768a39f4b7d4c08035597a59"
-    },
-    {
       "package": "taps",
       "version": "0.6",
       "architecture": "all",
@@ -65,6 +55,19 @@
       "sha256": "5dfd3822d8f08c5091b006161ebbdc77820704a2fb9f650c714360798f07485e",
       "category": "Utilities",
       "featured": true
+    },
+    {
+      "package": "servermonitor",
+      "version": "2.1.0",
+      "architecture": "all",
+      "name": "ServerMonitor",
+      "description": "ServerMonitor allows you to monitor web GUI software from one application without having to use a web browser.",
+      "changelog": "Feature\tStatus\nDedicated Patch Notes tab\tAdded\nOpen GUI and Add GUI buttons\tUpdated\nDark charcoal and gold theme\tRedesigned\nLight theme\tRedesigned\nSaved GUI configurations\tRetained\nWebmin and HTTPS support\tRetained\nPersistent login sessions\tRetained\nFullscreen options\tRetained\nCustom server tower icon\tRetained\nSSH, VNC and other management tools\tRemain removed",
+      "url": "https://raw.githubusercontent.com/TapsOfficial/Taps-Repository/main/9091c292ed681f97b09e75cb6bbf68dbfa08e5ff9bc18487d89420ac8ed61721.deb",
+      "sha256": "9091c292ed681f97b09e75cb6bbf68dbfa08e5ff9bc18487d89420ac8ed61721",
+      "category": "Utilities",
+      "featured": false,
+      "icon": "https://raw.githubusercontent.com/TapsOfficial/Taps-Repository/main/image-6b38aeafae42edb3ad963d5f0bb2eb62f4424207b346b46cc0956cf02eb7a6cc.png"
     }
   ]
 }
