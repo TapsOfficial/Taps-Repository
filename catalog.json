@@ -1,16 +1,6 @@
 {
   "apps": [
     {
-      "package": "innerchat",
-      "version": "1.5.2",
-      "architecture": "all",
-      "name": "InnerChat",
-      "description": "IP based communication platform.  Talk to other devices on the same network using this application.",
-      "changelog": "Latest Update",
-      "url": "https://raw.githubusercontent.com/TapsOfficial/Taps-Repository/main/39db5b737338fcb582b512d78b30ce194a32dc98d96f0989f737fe6b0d9d798b.deb",
-      "sha256": "39db5b737338fcb582b512d78b30ce194a32dc98d96f0989f737fe6b0d9d798b"
-    },
-    {
       "package": "taps",
       "version": "0.6",
       "architecture": "all",
@@ -71,6 +61,19 @@
       "category": "Utilities",
       "featured": false,
       "icon": "https://raw.githubusercontent.com/TapsOfficial/Taps-Repository/main/image-65e829cfafa5adb80810c21e0266aefd11320579a20f3a7b64c16699866f5f01.png"
+    },
+    {
+      "package": "innerchat",
+      "version": "1.6.0",
+      "architecture": "all",
+      "name": "InnerChat",
+      "description": "IP based communication platform.  Talk to other devices on the same network using this application.",
+      "changelog": "Changes for v1.6\n- New official icon: The router connecting two blue chat bubbles.\n- Black dark mode: Pure black backgrounds, charcoal controls, white text, and gold accents.\n- Patches & Updates tab: View the installed version and install local update packages.\n- Compact interface: Maintain support for 640 \u00d7 480 displays, with an always-visible message input.\n- Existing functionality: Retain private chats, group messaging, file transfers, account approvals, and network discovery.",
+      "url": "https://raw.githubusercontent.com/TapsOfficial/Taps-Repository/main/0adcee9f9f266703305bce56d170a3a8f1b039a9b057a3189ed36c22a82d21c0.deb",
+      "sha256": "0adcee9f9f266703305bce56d170a3a8f1b039a9b057a3189ed36c22a82d21c0",
+      "category": "Utilities",
+      "featured": false,
+      "icon": "https://raw.githubusercontent.com/TapsOfficial/Taps-Repository/main/image-6b4fbb016fda9f37194a8dcfb150fd6d5a333f4141190a4856efcb8e734b23b0.png"
     }
   ]
 }
