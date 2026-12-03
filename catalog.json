@@ -37,19 +37,6 @@
       "featured": true
     },
     {
-      "package": "servermonitor",
-      "version": "2.1.0",
-      "architecture": "all",
-      "name": "ServerMonitor",
-      "description": "ServerMonitor allows you to monitor web GUI software from one application without having to use a web browser.",
-      "changelog": "Feature\tStatus\nDedicated Patch Notes tab\tAdded\nOpen GUI and Add GUI buttons\tUpdated\nDark charcoal and gold theme\tRedesigned\nLight theme\tRedesigned\nSaved GUI configurations\tRetained\nWebmin and HTTPS support\tRetained\nPersistent login sessions\tRetained\nFullscreen options\tRetained\nCustom server tower icon\tRetained\nSSH, VNC and other management tools\tRemain removed",
-      "url": "https://raw.githubusercontent.com/TapsOfficial/Taps-Repository/main/9091c292ed681f97b09e75cb6bbf68dbfa08e5ff9bc18487d89420ac8ed61721.deb",
-      "sha256": "9091c292ed681f97b09e75cb6bbf68dbfa08e5ff9bc18487d89420ac8ed61721",
-      "category": "Utilities",
-      "featured": false,
-      "icon": "https://raw.githubusercontent.com/TapsOfficial/Taps-Repository/main/image-6b38aeafae42edb3ad963d5f0bb2eb62f4424207b346b46cc0956cf02eb7a6cc.png"
-    },
-    {
       "package": "innerchat",
       "version": "1.6.0",
       "architecture": "all",
@@ -74,6 +61,19 @@
       "category": "Utilities",
       "featured": false,
       "icon": "https://raw.githubusercontent.com/TapsOfficial/Taps-Repository/main/image-65e829cfafa5adb80810c21e0266aefd11320579a20f3a7b64c16699866f5f01.png"
+    },
+    {
+      "package": "servermonitor",
+      "version": "2.1.1",
+      "architecture": "all",
+      "name": "Server Monitor",
+      "description": "ServerMonitor allows you to monitor web GUI software from one application without having to use a web browser.",
+      "changelog": "Feature\tStatus\nDedicated Patch Notes tab\tAdded\nOpen GUI and Add GUI buttons\tUpdated\nDark charcoal and gold theme\tRedesigned\nLight theme\tRedesigned\nSaved GUI configurations\tRetained\nWebmin and HTTPS support\tRetained\nPersistent login sessions\tRetained\nFullscreen options\tRetained\nCustom server tower icon\tRetained\nSSH, VNC and other management tools\tRemain removed",
+      "url": "https://raw.githubusercontent.com/TapsOfficial/Taps-Repository/main/6fe68bccfc713e7763a22a2ab49fa39fcf29d3444cc62925c697d1cfdb2336ee.deb",
+      "sha256": "6fe68bccfc713e7763a22a2ab49fa39fcf29d3444cc62925c697d1cfdb2336ee",
+      "category": "Utilities",
+      "featured": false,
+      "icon": "https://raw.githubusercontent.com/TapsOfficial/Taps-Repository/main/image-6b38aeafae42edb3ad963d5f0bb2eb62f4424207b346b46cc0956cf02eb7a6cc.png"
     }
   ]
 }
