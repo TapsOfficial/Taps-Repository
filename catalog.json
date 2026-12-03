@@ -1,16 +1,6 @@
 {
   "apps": [
     {
-      "package": "network-monitor",
-      "version": "1.5.1",
-      "architecture": "all",
-      "name": "Network Monitor",
-      "description": "Device detection application",
-      "changelog": "Newest Version",
-      "url": "https://raw.githubusercontent.com/TapsOfficial/Taps-Repository/main/cf5de2d87fbce4af5adf9df841a8ea4810398d2e6a6b23afc55101e724cafe19.deb",
-      "sha256": "cf5de2d87fbce4af5adf9df841a8ea4810398d2e6a6b23afc55101e724cafe19"
-    },
-    {
       "package": "innerchat",
       "version": "1.5.2",
       "architecture": "all",
@@ -68,6 +58,19 @@
       "category": "Utilities",
       "featured": false,
       "icon": "https://raw.githubusercontent.com/TapsOfficial/Taps-Repository/main/image-6b38aeafae42edb3ad963d5f0bb2eb62f4424207b346b46cc0956cf02eb7a6cc.png"
+    },
+    {
+      "package": "network-monitor",
+      "version": "1.6.0",
+      "architecture": "all",
+      "name": "Network Monitor",
+      "description": "Device detection application",
+      "changelog": "Section\tImprovements\nDevices\tCleaner device inventory and status indicators\nNetwork Map\tRouter and client device illustrations\nAlerts\tConsistent styling and readable event history\nSettings\tSelectable display ratios and window sizes\nPatches & Updates\tInstalled version, update checks and local patch installation",
+      "url": "https://raw.githubusercontent.com/TapsOfficial/Taps-Repository/main/42bc0f8bc0af963f1673d06c858612d55085f9f58c5d547b8d279506bd682fc9.deb",
+      "sha256": "42bc0f8bc0af963f1673d06c858612d55085f9f58c5d547b8d279506bd682fc9",
+      "category": "Utilities",
+      "featured": false,
+      "icon": "https://raw.githubusercontent.com/TapsOfficial/Taps-Repository/main/image-65e829cfafa5adb80810c21e0266aefd11320579a20f3a7b64c16699866f5f01.png"
     }
   ]
 }
